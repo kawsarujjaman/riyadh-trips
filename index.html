@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover the beauty of Saudi Arabia with RiyadhTours — Premium travel packages to Riyadh, Jeddah, AlUla, Abha, Taif and beyond. Book your dream trip today." />
+  <meta name="keywords" content="Saudi Arabia travel, tourism packages, Riyadh trips, AlUla tours, Jeddah travel, luxury travel Saudi" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="RiyadhTours — Premium Saudi Arabia Travel" />
+  <meta property="og:description" content="Luxury travel packages across Saudi Arabia. Book now and experience the Kingdom." />
+  <meta property="og:type" content="website" />
+  <title>Riyadh Tours | Premium Saudi Arabia Travel & Tourism</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     LIVE BOOKING NOTIFICATIONS
+============================================================ -->
+<div id="liveNotification" class="live-notification" aria-live="polite">
+  <div class="notif-avatar">
+    <i class="bi bi-person-circle"></i>
+  </div>
+  <div class="notif-text">
+    <strong>Ahmed</strong> from Riyadh booked just now
+    <span class="notif-badge">Confirmed ✓</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     STICKY NAVBAR
+============================================================ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#hero">
+      <span class="brand-icon"><i class="bi bi-compass"></i></span>
+      <span class="brand-text">riyadh<span class="brand-accent">Tours</span></span>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+      aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="toggler-icon"><i class="bi bi-list"></i></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <!-- Language Switcher -->
+        <li class="nav-item">
+          <button class="lang-btn" id="langSwitcher" aria-label="Switch language">
+            <i class="bi bi-globe2"></i> <span id="langLabel">العربية</span>
+          </button>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a href="#contact" class="btn btn-gold-sm">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+============================================================ -->
+<section id="hero" class="hero-section" aria-label="Hero">
+  <!-- Background Layers -->
+  <div class="hero-bg">
+    <div class="hero-img-layer" style="background-image: url('https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?w=1600&q=80')"></div>
+    <div class="hero-gradient"></div>
+    <div class="hero-pattern"></div>
+  </div>
+
+  <!-- Floating Booking Badge -->
+  <div class="floating-badge animate-float" aria-label="Special offer badge">
+    <i class="bi bi-star-fill"></i>
+    <div>
+      <strong>Eid Special</strong>
+      <span>Up to 40% OFF</span>
+    </div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-7 col-xl-6">
+        <div class="hero-text-wrap">
+          <span class="hero-eyebrow animate-up delay-1">
+            <i class="bi bi-geo-alt-fill"></i> Saudi Arabia's #1 Travel Platform
+          </span>
+          <h1 class="hero-headline animate-up delay-2">
+            Discover the<br/>
+            <em>Golden Kingdom</em><br/>
+            Like Never Before
+          </h1>
+          <p class="hero-sub animate-up delay-3">
+            Handcrafted luxury travel experiences across Saudi Arabia. From ancient AlUla to vibrant Jeddah — your perfect journey starts here.
+          </p>
+          <div class="hero-cta-group animate-up delay-4">
+            <a href="#contact" class="btn btn-gold btn-lg hero-cta-primary">
+              <i class="bi bi-calendar3"></i> Book Your Trip
+            </a>
+            <a href="https://wa.me/966500000000?text=Hello%2C%20I%27d%20like%20to%20book%20a%20trip" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+              <i class="bi bi-whatsapp"></i> WhatsApp Us
+            </a>
+          </div>
+          <!-- Trust Signals -->
+          <div class="hero-trust animate-up delay-5">
+            <div class="trust-item">
+              <strong>10K+</strong><span>Happy Travelers</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>4.9★</strong><span>Average Rating</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>50+</strong><span>Destinations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator animate-bounce" aria-hidden="true">
+    <i class="bi bi-chevron-down"></i>
+  </div>
+</section>
+
+<!-- ============================================================
+     SCARCITY BAR
+============================================================ -->
+<div class="scarcity-bar" role="alert" aria-live="polite">
+  <div class="container">
+    <div class="scarcity-inner">
+      <span class="scarcity-pulse"></span>
+      <span class="scarcity-msg">
+        <i class="bi bi-fire"></i>
+        <strong>Only 4 seats left</strong> for Eid AlUla package — &nbsp;
+        <strong id="bookingCount">23</strong> bookings today · Last chance offer!
+      </span>
+      <a href="#contact" class="scarcity-link">Grab Your Spot <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     COUNTDOWN TIMER
+============================================================ -->
+<section id="countdown" class="countdown-section" aria-label="Countdown timer">
+  <div class="container">
+    <div class="countdown-wrap">
+      <div class="countdown-left">
+        <span class="countdown-eyebrow"><i class="bi bi-clock-history"></i> Limited Eid Offer</span>
+        <h2 class="countdown-title">Special Offer Ends In</h2>
+        <p class="countdown-sub">Don't miss our biggest discount of the year. Book before it's gone.</p>
+        <a href="#contact" class="btn btn-gold mt-3">Book Before It Expires</a>
+      </div>
+      <div class="countdown-right">
+        <div class="timer-grid">
+          <div class="timer-block">
+            <span class="timer-num" id="timer-days">00</span>
+            <span class="timer-label">Days</span>
+          </div>
+          <span class="timer-colon">:</span>
+          <div class="timer-block">
+            <span class="timer-num" id="timer-hours">00</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <span class="timer-colon">:</span>
+          <div class="timer-block">
+            <span class="timer-num" id="timer-mins">00</span>
+            <span class="timer-label">Minutes</span>
+          </div>
+          <span class="timer-colon">:</span>
+          <div class="timer-block">
+            <span class="timer-num" id="timer-secs">00</span>
+            <span class="timer-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     POPULAR DESTINATIONS
+============================================================ -->
+<section id="destinations" class="section-pad" aria-label="Destinations">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header text-center">
+      <span class="section-eyebrow">Explore the Kingdom</span>
+      <h2 class="section-title">Popular Destinations</h2>
+      <p class="section-sub">Curated experiences across Saudi Arabia's most breathtaking cities and landscapes</p>
+    </div>
+
+    <div class="row g-4 mt-2">
+
+      <!-- Destination Card: Riyadh -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp">
+        <article class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 1,200</span>
+            <span class="dest-country"><i class="bi bi-geo-fill"></i> Saudi Arabia</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">Riyadh</h3>
+            <p class="dest-card-desc">The vibrant capital — Kingdom Tower, Diriyah heritage, and world-class shopping await.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="4.8 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <span>4.8</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Destination Card: Jeddah -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="100">
+        <article class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 950</span>
+            <span class="dest-country"><i class="bi bi-geo-fill"></i> Saudi Arabia</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">Jeddah</h3>
+            <p class="dest-card-desc">Where the Red Sea meets history — Al-Balad old town, corniche, and legendary seafood.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="4.9 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <span>4.9</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Destination Card: AlUla -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="200">
+        <article class="dest-card dest-card--featured">
+          <div class="dest-featured-ribbon">Most Popular</div>
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1579033461380-adb47c3eb938?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 2,400</span>
+            <span class="dest-country"><i class="bi bi-geo-fill"></i> Saudi Arabia</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">AlUla</h3>
+            <p class="dest-card-desc">Ancient Nabataean tombs, rose-red canyons, and the wonder of Hegra — a UNESCO treasure.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="5 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <span>5.0</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Destination Card: Abha -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="0">
+        <article class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 1,100</span>
+            <span class="dest-country"><i class="bi bi-geo-fill"></i> Saudi Arabia</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">Abha</h3>
+            <p class="dest-card-desc">The cool mountain escape — misty peaks, cable cars over Aseer, and lush green landscapes.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="4.7 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <span>4.7</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Destination Card: Taif -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="100">
+        <article class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 800</span>
+            <span class="dest-country"><i class="bi bi-geo-fill"></i> Saudi Arabia</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">Taif</h3>
+            <p class="dest-card-desc">The City of Roses — fragrant rose farms, honey markets, and refreshing mountain air.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="4.6 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <span>4.6</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Destination Card: International -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="200">
+        <article class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1543158181-e6f9f6712055?w=800&q=75')">
+            <div class="dest-card-overlay"></div>
+            <span class="dest-price-badge">From SAR 3,500</span>
+            <span class="dest-country"><i class="bi bi-globe"></i> International</span>
+          </div>
+          <div class="dest-card-body">
+            <h3 class="dest-card-title">International Packages</h3>
+            <p class="dest-card-desc">Curated world-class packages to Europe, Asia, and beyond — tailored for Saudi travelers.</p>
+            <div class="dest-card-footer">
+              <div class="dest-stars" aria-label="4.8 out of 5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <span>4.8</span>
+              </div>
+              <a href="#contact" class="btn btn-gold-xs">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ============================================================
+     SPECIAL OFFERS
+============================================================ -->
+<section id="offers" class="section-pad offers-section" aria-label="Special Offers">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-eyebrow">Limited Time Only</span>
+      <h2 class="section-title">Exclusive Offers</h2>
+      <p class="section-sub">Grab these handpicked deals before they disappear — your dream trip at an unbeatable price</p>
+    </div>
+
+    <div class="row g-4 mt-2">
+
+      <!-- Offer 1 -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp">
+        <div class="offer-card">
+          <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1579033461380-adb47c3eb938?w=700&q=75')">
+            <span class="offer-discount-label">40% OFF</span>
+            <span class="offer-limited-badge"><i class="bi bi-lightning-fill"></i> Limited Offer</span>
+          </div>
+          <div class="offer-body">
+            <h3 class="offer-title">AlUla Heritage Tour</h3>
+            <p class="offer-desc">3 nights · Flights included · Private guide</p>
+            <div class="offer-pricing">
+              <span class="offer-old-price">SAR 4,000</span>
+              <span class="offer-new-price">SAR 2,400</span>
+            </div>
+            <div class="offer-stars" aria-label="5 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <span>(128 reviews)</span>
+            </div>
+            <a href="#contact" class="btn btn-gold w-100 mt-3">Book This Offer</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 2 -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="100">
+        <div class="offer-card offer-card--hot">
+          <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=700&q=75')">
+            <span class="offer-discount-label">35% OFF</span>
+            <span class="offer-limited-badge offer-badge--fire"><i class="bi bi-fire"></i> Selling Fast</span>
+          </div>
+          <div class="offer-body">
+            <h3 class="offer-title">Jeddah Luxury Escape</h3>
+            <p class="offer-desc">4 nights · Red Sea hotel · Corniche tours</p>
+            <div class="offer-pricing">
+              <span class="offer-old-price">SAR 2,800</span>
+              <span class="offer-new-price">SAR 1,820</span>
+            </div>
+            <div class="offer-stars" aria-label="4.9 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              <span>(97 reviews)</span>
+            </div>
+            <a href="#contact" class="btn btn-gold w-100 mt-3">Book This Offer</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 3 -->
+      <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="200">
+        <div class="offer-card">
+          <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=700&q=75')">
+            <span class="offer-discount-label">25% OFF</span>
+            <span class="offer-limited-badge"><i class="bi bi-clock-fill"></i> Ends Soon</span>
+          </div>
+          <div class="offer-body">
+            <h3 class="offer-title">Abha & Taif Mountain Bundle</h3>
+            <p class="offer-desc">5 nights · Cable car · Nature walks included</p>
+            <div class="offer-pricing">
+              <span class="offer-old-price">SAR 2,600</span>
+              <span class="offer-new-price">SAR 1,950</span>
+            </div>
+            <div class="offer-stars" aria-label="4.7 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              <span>(74 reviews)</span>
+            </div>
+            <a href="#contact" class="btn btn-gold w-100 mt-3">Book This Offer</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE US
+============================================================ -->
+<section class="section-pad why-section" aria-label="Why choose us">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-eyebrow">Our Promise</span>
+      <h2 class="section-title">Why Travelers Choose RiyadhTours</h2>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-sm-6 col-lg-3" data-animate="fadeUp">
+        <div class="why-card text-center">
+          <div class="why-icon"><i class="bi bi-shield-check-fill"></i></div>
+          <h4>100% Safe & Trusted</h4>
+          <p>Licensed by the Saudi Tourism Authority with verified guides and secure payments.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-animate="fadeUp" data-delay="100">
+        <div class="why-card text-center">
+          <div class="why-icon"><i class="bi bi-headset"></i></div>
+          <h4>24/7 Support</h4>
+          <p>Our team is always on standby via WhatsApp, phone, or chat — whenever you need us.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-animate="fadeUp" data-delay="200">
+        <div class="why-card text-center">
+          <div class="why-icon"><i class="bi bi-tag-fill"></i></div>
+          <h4>Best Price Guarantee</h4>
+          <p>We match any lower price you find — no questions asked. Book with confidence.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-animate="fadeUp" data-delay="300">
+        <div class="why-card text-center">
+          <div class="why-icon"><i class="bi bi-stars"></i></div>
+          <h4>Luxury Curated</h4>
+          <p>Every package is crafted by travel experts with deep local knowledge of Saudi Arabia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+============================================================ -->
+<section id="testimonials" class="section-pad testimonials-section" aria-label="Testimonials">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-eyebrow">Real Stories</span>
+      <h2 class="section-title">What Our Travelers Say</h2>
+      <p class="section-sub">Over 10,000 happy customers. Here are some of their stories.</p>
+    </div>
+
+    <div class="testimonials-track mt-5" id="testimonialsTrack">
+      <div class="row g-4">
+
+        <!-- Testimonial 1 -->
+        <div class="col-md-6 col-lg-4" data-animate="fadeUp">
+          <div class="testi-card">
+            <div class="testi-quote"><i class="bi bi-quote"></i></div>
+            <p class="testi-text">"The AlUla trip was absolutely breathtaking. Every detail was perfectly arranged — from the hotel to the private tour guide. I'll never forget Hegra at sunset."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #c9a84c, #8b6914)">A</div>
+              <div class="testi-info">
+                <strong>Ahmed Al-Rashidi</strong>
+                <span><i class="bi bi-geo-alt-fill"></i> Riyadh, Saudi Arabia</span>
+              </div>
+              <div class="testi-stars ms-auto" aria-label="5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="100">
+          <div class="testi-card testi-card--gold">
+            <div class="testi-quote"><i class="bi bi-quote"></i></div>
+            <p class="testi-text">"Booked the Jeddah family package for Eid. The team handled everything flawlessly — hotel, tours, even restaurant reservations. Truly 5-star service!"</p>
+            <div class="testi-footer">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #1a4a7a, #0d2d4f)">S</div>
+              <div class="testi-info">
+                <strong>Sara Al-Otaibi</strong>
+                <span><i class="bi bi-geo-alt-fill"></i> Jeddah, Saudi Arabia</span>
+              </div>
+              <div class="testi-stars ms-auto" aria-label="5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-md-6 col-lg-4" data-animate="fadeUp" data-delay="200">
+          <div class="testi-card">
+            <div class="testi-quote"><i class="bi bi-quote"></i></div>
+            <p class="testi-text">"RiyadhTours made our Europe trip seamless. They understood exactly what Saudi families need, and the attention to halal dining and prayer times was exceptional."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #2d7a4a, #1a4a2d)">K</div>
+              <div class="testi-info">
+                <strong>Khalid Bin-Nasser</strong>
+                <span><i class="bi bi-geo-alt-fill"></i> Dammam, Saudi Arabia</span>
+              </div>
+              <div class="testi-stars ms-auto" aria-label="5 stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Rating Summary -->
+    <div class="rating-summary mt-5 text-center" data-animate="fadeUp">
+      <div class="rating-big">4.9</div>
+      <div class="rating-stars-lg" aria-label="4.9 out of 5 stars">
+        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+      </div>
+      <p>Based on <strong>2,847</strong> verified reviews on Google, TripAdvisor, and Booking.com</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     LEAD FORM / CONTACT
+============================================================ -->
+<section id="contact" class="section-pad contact-section" aria-label="Book a trip">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+
+      <!-- Left: Info -->
+      <div class="col-lg-5">
+        <div class="contact-info-wrap">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Start Planning<br/>Your Journey</h2>
+          <p class="section-sub">Fill in your details and our travel experts will contact you within 1 hour with a custom itinerary.</p>
+          <ul class="contact-perks">
+            <li><i class="bi bi-check-circle-fill"></i> Free personalized itinerary</li>
+            <li><i class="bi bi-check-circle-fill"></i> Response within 1 hour</li>
+            <li><i class="bi bi-check-circle-fill"></i> No booking fee</li>
+            <li><i class="bi bi-check-circle-fill"></i> Best price guaranteed</li>
+          </ul>
+          <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn-whatsapp mt-3">
+            <i class="bi bi-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="col-lg-7">
+        <div class="contact-form-card">
+          <div class="form-card-header">
+            <h3>Book Your Free Consultation</h3>
+            <p>Complete in under 60 seconds</p>
+          </div>
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label for="fieldName" class="form-label">Full Name *</label>
+                <input type="text" id="fieldName" name="name" class="form-control" placeholder="Your name" required />
+              </div>
+              <div class="col-sm-6">
+                <label for="fieldPhone" class="form-label">Phone Number *</label>
+                <input type="tel" id="fieldPhone" name="phone" class="form-control" placeholder="+966 5XX XXX XXXX" required />
+              </div>
+              <div class="col-sm-6">
+                <label for="fieldDestination" class="form-label">Destination *</label>
+                <select id="fieldDestination" name="destination" class="form-select" required>
+                  <option value="" disabled selected>Choose destination</option>
+                  <option>Riyadh</option>
+                  <option>Jeddah</option>
+                  <option>AlUla</option>
+                  <option>Abha</option>
+                  <option>Taif</option>
+                  <option>International Package</option>
+                </select>
+              </div>
+              <div class="col-sm-6">
+                <label for="fieldDate" class="form-label">Travel Date *</label>
+                <input type="date" id="fieldDate" name="date" class="form-control" required />
+              </div>
+              <div class="col-sm-6">
+                <label for="fieldGuests" class="form-label">Number of Guests *</label>
+                <select id="fieldGuests" name="guests" class="form-select" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option>1 Person</option>
+                  <option>2 Persons</option>
+                  <option>3–5 Persons</option>
+                  <option>6–10 Persons</option>
+                  <option>Group (10+)</option>
+                </select>
+              </div>
+              <div class="col-sm-6">
+                <label for="fieldBudget" class="form-label">Budget Range</label>
+                <select id="fieldBudget" name="budget" class="form-select">
+                  <option value="" disabled selected>Select budget</option>
+                  <option>Under SAR 2,000</option>
+                  <option>SAR 2,000 – 5,000</option>
+                  <option>SAR 5,000 – 10,000</option>
+                  <option>SAR 10,000+</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-gold btn-lg w-100 form-submit-btn" id="formSubmitBtn">
+                  <span class="btn-text"><i class="bi bi-send-fill"></i> Get My Free Quote</span>
+                  <span class="btn-loading d-none"><span class="spinner-border spinner-border-sm me-2"></span>Sending…</span>
+                </button>
+              </div>
+              <div class="col-12">
+                <p class="form-disclaimer"><i class="bi bi-lock-fill"></i> Your information is 100% secure. We never share your data.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+============================================================ -->
+<section id="faq" class="section-pad faq-section" aria-label="FAQ">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion faq-accordion mt-5" id="faqAccordion">
+
+          <div class="accordion-item faq-item" data-animate="fadeUp">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                How do I book a trip with RiyadhTours?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Simply fill out our quick booking form above or contact us via WhatsApp. Our travel consultant will call you within 1 hour to discuss your preferences and create a tailored itinerary.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item" data-animate="fadeUp" data-delay="50">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                What payment methods do you accept?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We accept bank transfers, credit/debit cards (Visa, Mastercard, Mada), Apple Pay, STC Pay, and cash payments at our offices in Riyadh and Jeddah.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item" data-animate="fadeUp" data-delay="100">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                Can I customize my travel package?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Absolutely! All our packages are fully customizable. We can adjust hotels, duration, activities, and add-ons to perfectly suit your preferences and budget.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item" data-animate="fadeUp" data-delay="150">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                What is your cancellation policy?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We offer free cancellation up to 7 days before travel. Cancellations within 7 days incur a 25% fee. Emergency cancellations are handled on a case-by-case basis with our support team.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item" data-animate="fadeUp" data-delay="200">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                Do you offer group and family packages?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes! We specialize in family and group travel. Groups of 10+ receive special discounts, dedicated coordination, and priority support throughout the trip.
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /accordion -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a href="#hero" class="footer-logo">
+              <span class="brand-icon"><i class="bi bi-compass"></i></span>
+              <span class="brand-text">Riyadh<span class="brand-accent">Tours</span></span>
+            </a>
+            <p class="footer-tagline">Saudi Arabia's premium travel partner — turning your dream journeys into unforgettable realities.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" aria-label="Snapchat"><i class="bi bi-snapchat"></i></a>
+              <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="https://wa.me/966500000000" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Book Now</a></li>
+          </ul>
+        </div>
+
+        <!-- Destinations -->
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-heading">Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="#contact">Riyadh Packages</a></li>
+            <li><a href="#contact">Jeddah Packages</a></li>
+            <li><a href="#contact">AlUla Tours</a></li>
+            <li><a href="#contact">Abha Mountain Trips</a></li>
+            <li><a href="#contact">International Travel</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-contact-list">
+            <li><i class="bi bi-telephone-fill"></i> +966 500 000 000</li>
+            <li><i class="bi bi-envelope-fill"></i> hello@riyadh .sa</li>
+            <li><i class="bi bi-geo-alt-fill"></i> King Fahd Road, Riyadh, KSA</li>
+            <li><i class="bi bi-clock-fill"></i> Sun–Thu: 8AM – 10PM</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <p>© 2025 RiyadhTours. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING BUTTONS
+============================================================ -->
+<!-- WhatsApp Sticky -->
+<a href="https://wa.me/966500000000?text=Hello%2C%20I%27d%20like%20to%20book%20a%20trip" target="_blank" rel="noopener"
+   class="fab-whatsapp" aria-label="Chat on WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+  <span class="fab-tooltip">Chat with us</span>
+</a>
+
+<!-- Floating Book Now CTA -->
+<div class="fab-book" id="fabBook" aria-hidden="true">
+  <a href="#contact" class="btn btn-gold btn-sm">
+    <i class="bi bi-calendar-check-fill"></i> Book Now
+  </a>
+</div>
+
+<!-- ============================================================
+     EXIT INTENT POPUP
+============================================================ -->
+<div class="popup-overlay" id="exitPopup" role="dialog" aria-modal="true" aria-label="Special offer popup" hidden>
+  <div class="popup-card">
+    <button class="popup-close" id="popupClose" aria-label="Close popup">&times;</button>
+    <div class="popup-badge"><i class="bi bi-gift-fill"></i> Exclusive Offer</div>
+    <h2 class="popup-title">Wait! Don't Leave Empty-Handed</h2>
+    <p class="popup-sub">Get an <strong>extra 15% off</strong> your first booking when you subscribe now.</p>
+    <div class="popup-highlight">Use code: <strong>RIHLA15</strong></div>
+    <form class="popup-form" id="popupForm" novalidate>
+      <input type="text" placeholder="Your name" class="form-control mb-2" required />
+      <input type="tel" placeholder="Your WhatsApp number" class="form-control mb-3" required />
+      <button type="submit" class="btn btn-gold w-100"><i class="bi bi-whatsapp"></i> Claim My 15% Discount</button>
+    </form>
+    <p class="popup-disclaimer">No spam. One-time offer. Limited availability.</p>
+  </div>
+</div>
+
+<!-- ============================================================
+     THANK YOU MODAL
+============================================================ -->
+<div class="modal fade" id="thankYouModal" tabindex="-1" aria-labelledby="thankYouTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content thankyou-modal">
+      <div class="modal-body text-center p-5">
+        <div class="thankyou-icon"><i class="bi bi-check-circle-fill"></i></div>
+        <h2 id="thankYouTitle" class="thankyou-title">Booking Request Received!</h2>
+        <p class="thankyou-sub">Thank you! Our travel expert will contact you <strong>within 1 hour</strong> to finalize your personalized itinerary.</p>
+        <div class="thankyou-code">Your Reference: <strong id="bookingRef">RIHLA-2025-001</strong></div>
+        <div class="d-grid gap-3 mt-4">
+          <a href="https://wa.me/966500000000?text=Hello%2C%20my%20booking%20reference%20is%20RIHLA-2025" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+            <i class="bi bi-whatsapp"></i> Confirm via WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline-navy" data-bs-dismiss="modal">Back to Homepage</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="main.js"></script>
+</body>
+</html>
